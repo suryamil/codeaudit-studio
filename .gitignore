@@ -1,0 +1,30 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+mobile/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend / Mobile
+node_modules/
+dist/
+build/
+.vite/
+.expo/
+.expo-verify-dist/
+
+# Logs & IDE
+*.log
+.vscode/
+.idea/
+.DS_Store
